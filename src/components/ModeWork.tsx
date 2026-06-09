@@ -1,6 +1,6 @@
 /** Mode 2 / 3 — Consolidation / Approfondissement : action servie, timer qui
  *  verrouille l'acces au corrige (reference seule), capture d'erreur en fin. */
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import type { WorkAction, WorkMode } from "../types";
 import { MODES, TIMERS } from "../constants";
 import { t } from "../theme";
@@ -29,7 +29,6 @@ export function ModeWork({
   const [remaining, setRemaining] = useState(total);
   const [running, setRunning] = useState(false);
   const [unlocked, setUnlocked] = useState(false);
-  const tick = useRef<number | null>(null);
 
   // Quand on passe a l'action suivante, on remet le timer a zero.
   useEffect(() => {
@@ -39,23 +38,22 @@ export function ModeWork({
     setErr("");
   }, [action?.id, total]);
 
+  // L'intervalle ne fait QUE decrementer (updater pur, pas d'effet de bord).
   useEffect(() => {
     if (!running) return;
-    tick.current = window.setInterval(() => {
-      setRemaining((r) => {
-        if (r <= 1) {
-          if (tick.current) clearInterval(tick.current);
-          setRunning(false);
-          setUnlocked(true);
-          return 0;
-        }
-        return r - 1;
-      });
+    const id = window.setInterval(() => {
+      setRemaining((r) => Math.max(0, r - 1));
     }, 1000);
-    return () => {
-      if (tick.current) clearInterval(tick.current);
-    };
+    return () => clearInterval(id);
   }, [running]);
+
+  // Le deblocage est gere a part : quand le compte atteint 0, on debloque.
+  useEffect(() => {
+    if (running && remaining === 0) {
+      setRunning(false);
+      setUnlocked(true);
+    }
+  }, [running, remaining]);
 
   if (!action) {
     return (
@@ -70,8 +68,7 @@ export function ModeWork({
 
   function unlockNow() {
     if (confirm("Tu as vraiment cherché ? Débloquer le corrigé maintenant.")) {
-      if (tick.current) clearInterval(tick.current);
-      setRunning(false);
+      setRunning(false); // l'intervalle se nettoie tout seul (cleanup sur running=false)
       setUnlocked(true);
     }
   }

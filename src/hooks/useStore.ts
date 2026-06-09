@@ -69,6 +69,7 @@ export function useStore() {
           a: clean,
           box: 0,
           due: todayNum(),
+          kind: "error",
         },
         ...s.targeted,
       ],
@@ -82,7 +83,7 @@ export function useStore() {
     if (!qq || !aa) return;
     setState((s) => ({
       ...s,
-      targeted: [{ id: uid(), q: qq, a: aa, box: 0, due: todayNum() }, ...s.targeted],
+      targeted: [{ id: uid(), q: qq, a: aa, box: 0, due: todayNum(), kind: "personal" }, ...s.targeted],
     }));
   }
 
@@ -103,9 +104,9 @@ export function useStore() {
     return pool[cursor % pool.length];
   }
 
-  /** Nombre de cartes "a revoir" echues (pour le badge d'accueil). */
+  /** Nombre de cartes "a revoir" (erreurs) echues, pour le badge. Exclut le perso. */
   const dueTargeted = useMemo(
-    () => state.targeted.filter((t) => t.due <= todayNum()).length,
+    () => state.targeted.filter((t) => t.kind !== "personal" && t.due <= todayNum()).length,
     [state.targeted],
   );
 

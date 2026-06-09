@@ -1,5 +1,5 @@
 /** Mode 1 — Reactivation : flashcards Leitner, rotation sur tout le programme. */
-import { useRef, useState } from "react";
+import { useState } from "react";
 import type { SessionCard, UserState } from "../types";
 import { mode1Pool } from "../lib/session";
 import { buildDeck } from "../lib/leitner";
@@ -19,12 +19,9 @@ export function Mode1({
   onFinish: () => void;
   onBack: () => void;
 }) {
-  // Le deck est fige au montage : on ne le recalcule pas a chaque "su/pas su".
-  const deckRef = useRef<SessionCard[] | null>(null);
-  if (!deckRef.current) {
-    deckRef.current = buildDeck(mode1Pool(state), todayNum());
-  }
-  const deck = deckRef.current;
+  // Le deck est fige au montage via l'initialiseur useState (execute une seule
+  // fois, hors du corps de render : pas de Math.random impur pendant le rendu).
+  const [deck] = useState<SessionCard[]>(() => buildDeck(mode1Pool(state), todayNum()));
 
   const [i, setI] = useState(0);
   const [revealed, setRevealed] = useState(false);

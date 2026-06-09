@@ -66,13 +66,20 @@ export interface Leitner {
   due: number;
 }
 
-/** Carte "a revoir", creee depuis une erreur en fin de seance Mode 2/3. */
+/**
+ * Carte ajoutee par l'utilisateur, persistee a part du contenu :
+ *  - "error"    : creee depuis une erreur (a revoir, prioritaire, badge).
+ *  - "personal" : carte perso saisie dans "contenu" (se comporte comme du
+ *    contenu en rotation, ne gonfle pas le badge "a revoir").
+ * kind absent (anciennes donnees) => traite comme "error".
+ */
 export interface TargetedCard {
   id: string;
   q: string;
   a: string;
   box: number;
   due: number;
+  kind?: "error" | "personal";
 }
 
 /** Tout ce qui est persiste dans localStorage. */

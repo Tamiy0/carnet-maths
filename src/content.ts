@@ -34,20 +34,38 @@ function toAction(
   };
 }
 
-/** Pool Mode 2 : exercices "consolidation" de tout le programme. */
-export const m2Pool: WorkAction[] = chapters.flatMap((ch) =>
-  ch.exercises.filter((e) => e.mode === "m2").map((e) => toAction(e, ch.name)),
+/**
+ * Entrelace plusieurs groupes (round-robin) : [a1,a2] + [b1,b2,b3] -> a1,b1,a2,b2,b3.
+ * Ainsi le curseur de rotation alterne entre chapitres au lieu d'epuiser le
+ * premier chapitre avant de passer au suivant ("rotation tout le programme").
+ */
+function interleave<T>(groups: T[][]): T[] {
+  const out: T[] = [];
+  const max = groups.reduce((m, g) => Math.max(m, g.length), 0);
+  for (let i = 0; i < max; i++) {
+    for (const g of groups) {
+      if (i < g.length) out.push(g[i]);
+    }
+  }
+  return out;
+}
+
+/** Pool Mode 2 : exercices "consolidation", entrelaces sur tout le programme. */
+export const m2Pool: WorkAction[] = interleave(
+  chapters.map((ch) =>
+    ch.exercises.filter((e) => e.mode === "m2").map((e) => toAction(e, ch.name)),
+  ),
 );
 
-/** Pool Mode 3 : exercices durs des chapitres + problemes transverses. */
-export const m3Pool: WorkAction[] = [
-  ...chapters.flatMap((ch) =>
+/** Pool Mode 3 : exercices durs des chapitres + problemes transverses, entrelaces. */
+export const m3Pool: WorkAction[] = interleave([
+  ...chapters.map((ch) =>
     ch.exercises.filter((e) => e.mode === "m3").map((e) => toAction(e, ch.name)),
   ),
-  ...content.problems.map((p) => ({
+  content.problems.map((p) => ({
     id: p.id,
     source: p.source,
     statement: p.statement,
     corrigeRef: p.corrigeRef,
   })),
-];
+]);

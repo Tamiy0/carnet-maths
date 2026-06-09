@@ -31,14 +31,15 @@ export function mode1Pool(state: UserState): SessionCard[] {
     };
   });
 
-  const targeted: SessionCard[] = state.targeted.map((t) => ({
+  // Cartes perso => tag "content" (rotation, pas "a revoir") ; erreurs => "targeted".
+  const fromUser: SessionCard[] = state.targeted.map((t) => ({
     id: t.id,
     q: t.q,
     a: t.a,
-    tag: "targeted",
+    tag: t.kind === "personal" ? "content" : "targeted",
     box: t.box,
     due: t.due,
   }));
 
-  return [...targeted, ...content];
+  return [...fromUser, ...content];
 }

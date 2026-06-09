@@ -22,20 +22,32 @@ const TAG_ORDER = { targeted: 0, content: 1 } as const;
 
 /**
  * Construit le deck d'une seance Mode 1.
- * - cartes echues (due <= aujourd'hui) d'abord, triees par priorite puis echeance ;
+ * - cartes echues (due <= aujourd'hui) d'abord ; les "a revoir" sont prioritaires
+ *   MAIS sans jamais affamer le contenu : si du contenu est echu, on lui reserve
+ *   au moins un tiers du deck (sinon un backlog de cartes a revoir masquerait
+ *   toute la rotation programme) ;
  * - si rien n'est echu, on retombe sur tout le pool (jamais de deck vide) ;
  * - plafonne a `limit` pour garder une seance courte (~10 min).
  *
  * La rotation "tout le programme" est assuree par le melange du pool en amont.
  */
 export function buildDeck(pool: SessionCard[], today: number, limit = 8): SessionCard[] {
-  const due = pool
-    .filter((c) => c.due <= today)
-    .sort((a, b) => TAG_ORDER[a.tag] - TAG_ORDER[b.tag] || a.due - b.due);
+  const dueAll = pool.filter((c) => c.due <= today);
 
-  const base = due.length
-    ? due
-    : [...pool].sort((a, b) => TAG_ORDER[a.tag] - TAG_ORDER[b.tag]);
+  if (dueAll.length === 0) {
+    // rien d'echu : on pioche dans tout le pool, "a revoir" en tete
+    return [...pool]
+      .sort((a, b) => TAG_ORDER[a.tag] - TAG_ORDER[b.tag])
+      .slice(0, limit);
+  }
 
-  return base.slice(0, limit);
+  const byDue = (a: SessionCard, b: SessionCard) => a.due - b.due;
+  const targeted = dueAll.filter((c) => c.tag === "targeted").sort(byDue);
+  const content = dueAll.filter((c) => c.tag === "content").sort(byDue);
+
+  // On reserve ~1/3 du deck au contenu quand il y en a d'echu.
+  const reserved = content.length ? Math.ceil(limit / 3) : 0;
+  const maxTargeted = Math.max(0, limit - reserved);
+
+  return [...targeted.slice(0, maxTargeted), ...content].slice(0, limit);
 }

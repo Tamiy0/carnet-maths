@@ -14,7 +14,12 @@ export function yesterdayKey(): string {
   return dayKey(new Date(Date.now() - 86_400_000));
 }
 
-/** Numero de jour (entier) servant d'echeance aux cartes. */
-export function todayNum(): number {
-  return Math.floor(Date.now() / 86_400_000);
+/**
+ * Numero de jour (entier) servant d'echeance aux cartes.
+ * Base sur le jour CIVIL LOCAL (coherent avec dayKey / le streak) : on prend
+ * minuit local projete en UTC, ce qui donne un entier exact qui s'incremente de
+ * 1 par jour calendaire, sans derive de fuseau ni de changement d'heure (DST).
+ */
+export function todayNum(d: Date = new Date()): number {
+  return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86_400_000);
 }

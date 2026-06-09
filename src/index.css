@@ -1,0 +1,40 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #13161e; /* encre de nuit : evite le flash blanc avant le rendu React */
+  color: #e9ebf2;
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  /* On bloque le pull-to-refresh accidentel pendant une seance. */
+  overscroll-behavior-y: none;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+input,
+textarea,
+button {
+  font-family: inherit;
+}
+
+/* Placeholder lisible sur fond sombre */
+::placeholder {
+  color: #5a6072;
+  opacity: 1;
+}

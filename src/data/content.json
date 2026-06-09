@@ -1,0 +1,1744 @@
+{
+  "version": 1,
+  "generatedAt": "2026-06-09T12:12:24+00:00",
+  "chapters": [
+    {
+      "id": "ch01-sommes-et-produits",
+      "num": 1,
+      "name": "Sommes et produits",
+      "cards": [
+        {
+          "id": "prog-ch1-somme-et-produit-d-une-famille-finie-de-nombres-ree",
+          "q": "Énoncer / définir : Somme et produit d’une famille finie de nombres réels",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch1-sommes-et-produits-telescopiques-exemples-de-chang",
+          "q": "Énoncer / définir : Sommes et produits télescopiques, exemples de chang",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch1-expressions-simplifiees-de-k-k2-xk",
+          "q": "Énoncer / définir : Expressions simplifiées de k, k2, xk",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch1-sommes-doubles",
+          "q": "Énoncer / définir : Sommes doubles",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch1-produit-de-deux-sommes-finies",
+          "q": "Énoncer / définir : Produit de deux sommes finies",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch1-rappels-sur-la-factorielle-les-coefficients-binomia",
+          "q": "Énoncer / définir : Rappels sur la factorielle, les coefficients binomiaux",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch1-formule-du-binome-dans-r",
+          "q": "Énoncer / définir : Formule du binôme dans R",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ar1-1-exo-1",
+          "source": "AR1-1",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N∗. Calculer: X k. k=1 n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-1-exo-2",
+          "source": "AR1-1",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N∗. Calculer: X n. k=1 n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-1-exo-3",
+          "source": "AR1-1",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N. Calculer: X 3. k=0 n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-1-exo-4",
+          "source": "AR1-1",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ≥ 2 un entier naturel. Calculer: X 3k. k=2",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-1-exo-5",
+          "source": "AR1-1",
+          "ref": "exo 5",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": true,
+          "statement": "Soit n ∈ N∗, calculer X n √ 1 √. k + 1 + k k=1",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-2-exo-1",
+          "source": "AR1-2",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Vrai ou faux: a b = a b. k k k k k=1 k=1 k=1 n n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-2-exo-2",
+          "source": "AR1-2",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Vrai ou faux: X a−1 = X a −1. k k k=1 k=1 n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-2-exo-3",
+          "source": "AR1-2",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N, calculer S = X (2k − n + 2). k=0",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-2-exo-4",
+          "source": "AR1-2",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit E = {(i, j) ∈ N2, i + j = 3}, calculer X (i2 + j2). (i,j)∈E 10 X",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-2-exo-5",
+          "source": "AR1-2",
+          "ref": "exo 5",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Calculer S = k. k=5 n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-2-exo-6",
+          "source": "AR1-2",
+          "ref": "exo 6",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N, calculer S = X (−1)k n k=1",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-3-exo-1",
+          "source": "AR1-3",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N, calculer S = X ( k − k − 1). k=1 n−1",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-3-exo-2",
+          "source": "AR1-3",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit q ∈ C et n ≥ 4, calculer S = X qk. k=3 n X",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-3-exo-3",
+          "source": "AR1-3",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Calculer k × k! en faisant apparaitre une somme télescopique. k=0 2n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-3-exo-4",
+          "source": "AR1-3",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N, calculer S = X k3. k=n n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-3-exo-5",
+          "source": "AR1-3",
+          "ref": "exo 5",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit q ∈ C et n ∈ N∗, calculer X (−1)k qk. k=1",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-3-exo-6",
+          "source": "AR1-3",
+          "ref": "exo 6",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N avec n ≥ 2, démontrer que: S = X n 1 = n − 1. k2 − k n k=2 n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-3-exo-7",
+          "source": "AR1-3",
+          "ref": "exo 7",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "⋆ Calculer S = X (−1)k k2. k=1",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-4-exo-1",
+          "source": "AR1-4",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N∗, calculer X (2k + 1). k=4 n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-4-exo-2",
+          "source": "AR1-4",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N∗, calculer X 32k−1. k=1 n n n X X X",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-4-exo-3",
+          "source": "AR1-4",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Simplifier 2. i=1 j=1 k=1 100",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-4-exo-4",
+          "source": "AR1-4",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Calculer S = X (2a3k+1 + 2) où a ∈ R. k=1",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-4-exo-5",
+          "source": "AR1-4",
+          "ref": "exo 5",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Factoriser a5 + b5.",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-4-exo-6",
+          "source": "AR1-4",
+          "ref": "exo 6",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": true,
+          "statement": "Montrer que: ∀n ∈ N, 7|(8n − 1) On pourra proposer 3 preuves différentes.",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-5-exo-1",
+          "source": "AR1-5",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Écrire de deux façons différentes: S = a. ij 1≤i<j≤n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-5-exo-2",
+          "source": "AR1-5",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N, calculer: S = X 2p. 0≤p≤q≤n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-5-exo-3",
+          "source": "AR1-5",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soient I et J deux ensembles finis d’indices. Est-il vrai que: Y Y Y a = a a k k k k∈(I∪J) k∈I k∈J Y",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-5-exo-4",
+          "source": "AR1-5",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Vrai ou faux: i = (n!)!. 1≤i≤j≤n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-5-exo-5",
+          "source": "AR1-5",
+          "ref": "exo 5",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "⋆ Calculer: P = Y ij. 1≤i,j≤n et i̸=j",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-6-exo-1",
+          "source": "AR1-6",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Que vaut? Que vaut? 5 3",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-6-exo-2",
+          "source": "AR1-6",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soient k, p et n des entiers naturels avec p ≤ k ≤ n. Démontrer que:!!!! n − p n n k = k − p p k p",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-6-exo-3",
+          "source": "AR1-6",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit p ∈ N, écrire à l’aide de factorielles les quantités: A = 2 × 4 × 6 ×... × 2p B = 1 × 3 × 5 ×... × (2p + 1)",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-6-exo-4",
+          "source": "AR1-6",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": true,
+          "statement": "Démontrer par récurrence sur n ∈ N que: n n Y Y (4k − 2) = (n + k) k=1 k=1",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-7-exo-1",
+          "source": "AR1-7",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N, calculer X n n! 3k+1. k k=1",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-7-exo-2",
+          "source": "AR1-7",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Calculer S = n X +1 n! (−1)k où n ∈ N. k 22k+1 k=0",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-7-exo-3",
+          "source": "AR1-7",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N, proposer une formule qui met en jeu une somme double pour développer (a + b + c)n où (a, b, c) ∈ C3.",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-7-exo-4",
+          "source": "AR1-7",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": true,
+          "statement": "À l’aide de la formule du binôme de Newton, développer (1 + x )2n de deux façons différentes avec x ∈ R et n ∈ N. En identifiant les coefficients devant x n, en déduire une simplification de: X n n!2 S = k k=0",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-8-exo-1",
+          "source": "AR1-8",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N avec n ≥ 2. Calculer S = n X −1 n + 1!. k + 1 k=1 √ √",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar1-8-exo-2",
+          "source": "AR1-8",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N, démontrer que (2 + 3)n + (2 − 3)n est un entier naturel.",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "colle-01-exo-1",
+          "source": "Colle 01",
+          "ref": "exo 1",
+          "mode": "m3",
+          "difficulty": 3,
+          "favorite": false,
+          "statement": "1. Soit n ∈ N et k ∈ 0, n, établir l’égalité: n + 1 −1 n + 1 −1 n + 2 n −1 + = k k + 1 n + 1 k 1 n n −1 2. On pose S =. Démontrer que: n n + 1 i i=0 2 ∀n ∈ N, 2S = S + n+1 n n + 2 3. En déduire que: 1 n +1 2i ∀n ∈ N, S …",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-01-exo-2",
+          "source": "Colle 01",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": false,
+          "statement": "Soit n ∈ N, calculer S = (−1)n−kk(k + 1) n. n k k=0",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-01-exo-3",
+          "source": "Colle 01",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": false,
+          "statement": "On considère les polynômes: P = X2 − 2X + 1, P = 1, P = X + 1 et P = (X + 1)(X + 2). 0 1 2 a) Trouver trois réels α, β et γ tels que P = αP + βP + γP. 0 1 2 n b) En déduire la valeur de S = (k − 1)2k! ou` n ∈ N. n k=1 …",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-01-exo-4",
+          "source": "Colle 01",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N∗, calculer S = max(i, j). n 1≤i,j≤n",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-01-exo-6",
+          "source": "Colle 01",
+          "ref": "exo 6",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": false,
+          "statement": "Trouver toutes les fonctions f: R → R telles que: ∀(x, y) ∈ R2, f (y − f (x)) = 2 − x − y",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-01-exo-7",
+          "source": "Colle 01",
+          "ref": "exo 7",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N, étudier la proposition suivante: H: n2 ≤ 2n. n",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-01-exo-8",
+          "source": "Colle 01",
+          "ref": "exo 8",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": false,
+          "statement": "Soit (a ) une suite de réels positifs tels que: n n≥1  a = 1  1 n−1 ∀n ≥ 2, a2 = a  n k k=1 n Démontrer que pour tout n ≥ 1, on a: a ≥. n 4 4 Colle 1: Sommes et produits-Logique",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-01-exo-9",
+          "source": "Colle 01",
+          "ref": "exo 9",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Pour a ∈ C et n ∈ N∗, calculer: n n S = kak k k=1",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-01-exo-10",
+          "source": "Colle 01",
+          "ref": "exo 10",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soient (n, m) ∈ (N∗)2, calculer S = n kp. p p=0 k=0",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-01-exo-11",
+          "source": "Colle 01",
+          "ref": "exo 11",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N, calculer: n 1 (n − k)!(k + 1)! k=0",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-01-exo-12",
+          "source": "Colle 01",
+          "ref": "exo 12",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit (x ) ∈ Rn et x = x. Montrer que: k 1≤k≤n n+1 1 n n x x ≤ x2 k k+1 k k=1 k=1",
+          "corrigeRef": "corrigé inline"
+        }
+      ]
+    },
+    {
+      "id": "ch21-matrices",
+      "num": 21,
+      "name": "Matrices",
+      "cards": [
+        {
+          "id": "prog-ch21-ensemble-mn-p-k-des-matrices-a-n-lignes-et-p-colon",
+          "q": "Énoncer / définir : Ensemble Mn,p (K) des matrices à n lignes et p colonne",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-addition-multiplicatio",
+          "q": "Énoncer / définir : Addition, multiplicatio",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-matrices-elementaires",
+          "q": "Énoncer / définir : Matrices élémentaires",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-produit-matriciel",
+          "q": "Énoncer / définir : Produit matriciel;",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-produit-d-une-matrice-elementaire-de-mn-p-k-par-un",
+          "q": "Énoncer / définir : Produit d’une matrice élémentaire de Mn,p (K) par un",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-transposee-d-une-matrice",
+          "q": "Énoncer / définir : Transposée d’une matrice",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-operations-sur-les-transposees-combinaison-lineair",
+          "q": "Énoncer / définir : Opérations sur les transposées: combinaison linéair",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-interpretation-des-operations-elementaires-sur-les",
+          "q": "Énoncer / définir : Interprétation des opérations élémentaires sur les ligne",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-ecriture-matricielle-ax-b-d-un-systeme-lineaire",
+          "q": "Énoncer / définir : Écriture matricielle AX B d’un système linéaire",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-systeme-compatible",
+          "q": "Énoncer / définir : Système compatible",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-les-solutions-du-systeme-compatible-ax-b-sont-le",
+          "q": "Énoncer / définir : Les solutions du système compatible AX B sont le",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-x-y-ou-x-est-une-solution-particuliere-et-ou-y-pa",
+          "q": "Énoncer / définir : X Y, où X est une solution particulière et où Y pa",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-anneau-mn-k",
+          "q": "Énoncer / définir : Anneau Mn (K)",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-matrice-identite-matrice-scalaire",
+          "q": "Énoncer / définir : Matrice identité, matrice scalaire",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-matrices-symetriques-antisymetriques",
+          "q": "Énoncer / définir : Matrices symétriques, antisymétriques",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-formule-du-binome",
+          "q": "Énoncer / définir : Formule du binôme",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-produit-de-matrices-diagonales-de-matrices-triangu",
+          "q": "Énoncer / définir : Produit de matrices diagonales, de matrices triangulaire",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-matrice-inversible-inverse",
+          "q": "Énoncer / définir : Matrice inversible, inverse",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-groupe-lineaire",
+          "q": "Énoncer / définir : Groupe linéaire",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-inverse-d-une-transposee",
+          "q": "Énoncer / définir : Inverse d’une transposée",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-les-operations-elementaires-preservent-l-inversibi",
+          "q": "Énoncer / définir : Les opérations élémentaires préservent l’inversibilité",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-calcul-de-l-inverse-d-une-matrice-par-operations-e",
+          "q": "Énoncer / définir : Calcul de l’inverse d’une matrice, par opérations éléme",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        },
+        {
+          "id": "prog-ch21-condition-necessaire-et-suffisante-d-inversibilite",
+          "q": "Énoncer / définir : Condition nécessaire et suffisante d’inversibilité d’un",
+          "a": "À réciter de tête — vérifie l’énoncé exact dans ton cours."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ar21-1-exo-1",
+          "source": "AR21-1",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Montrer que T +(K) est un sous-espace vectoriel de M (K). Quelle est 2 2 sa dimension? Généraliser en remplaçant 2 par n ∈ N∗.! 0 1",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-1-exo-2",
+          "source": "AR21-1",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Calculer les puissances de A =. 1 0",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-1-exo-3",
+          "source": "AR21-1",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit A = (a ) ∈ M (K) et B = (b ) ∈ M (K). À quelle condition ij n,p ij q,r est-il possible d’effectuer le produit AB? Quand c’est possible, quelle est la taille de la matrice AB et quels sont ces coefficients?",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-10-exo-1",
+          "source": "AR21-10",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soient (A, B) ∈ GL (K)2. Montrer que AB et BA sont semblables. n!! A 0 A−1 0",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-10-exo-2",
+          "source": "AR21-10",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit M =. Est-il vrai que: M−1 =? 0 D 0 D−1",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-10-exo-3",
+          "source": "AR21-10",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit f ∈ L(R4) dont la matrice dans la base canonique notée B est:   1 −1 2 −2 0 0 1 −1 A =  . Déterminer Ker(f ), rg(f ) et Im(f ). 1 −1 1 0  1 −1 1 0",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-10-exo-4",
+          "source": "AR21-10",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soient (a ) n + 1 réels distincts et L = (L ) la famille des i 0≤i≤n i 0≤i≤n polynômes de Lagrange associés aux (a ). C’est-à-dire que: i 0≤i≤n ∀(i, j) ∈ 0, n 2, L (a ) = δ i j ij Démontrer que L est une base de R [X ]. …",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-11-exo-1",
+          "source": "AR21-11",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "À l’aide d’opérations élémentaires, transformer la matrice! 2 3 A = en une matrice de type J pour un certain r ∈ 0, 2. −4 −6 r   1 0 −2",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-11-exo-2",
+          "source": "AR21-11",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Transformer la matrice A =  3 1 2  en la matrice I à l’aide   3 −2 −1 −2 d’opérations élémentaires portant uniquement sur leslignes.",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-12-exo-5",
+          "source": "AR21-12",
+          "ref": "exo 5",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soient (A, B, C ) ∈ M (K)3 avec A inversible. On suppose que B = AC 3 justifier que rg(B) = rg(C ).",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-12-exo-6",
+          "source": "AR21-12",
+          "ref": "exo 6",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Deux matrices équivalentes carrées ont-elles la même trace?",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-12-exo-7",
+          "source": "AR21-12",
+          "ref": "exo 7",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Avec la nouvelle méthode vue en cours, calculer l’inverse de la matrice:   1 1 −1 A = 2 0 1    2 1 −1",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-12-exo-8",
+          "source": "AR21-12",
+          "ref": "exo 8",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "On considère deux matrices élémentaires de M (K), E et E avec n,p ab cd (a, c) ∈ 1, n 2 et (b, d ) ∈ 1, p 2. Peut-on passer de E par E à l’aide ab cd d’opérations élémentaires?   3 −2 −3",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-12-exo-9",
+          "source": "AR21-12",
+          "ref": "exo 9",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit A = −2 6 6 . Trouver tous les λ ∈ R tels que   2 −2 −2 rg(A − λI ) ≤ 2. 3",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-2-exo-1",
+          "source": "AR21-2",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "L’ensemble M (K) muni de l’addition et de la multiplication des 3,4 matrices est-il un anneau?",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-2-exo-2",
+          "source": "AR21-2",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Calculer les puissances de J = (1) ∈ M (K). n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-2-exo-3",
+          "source": "AR21-2",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Vrai ou faux: une matrice diagonale commute avec toutes les matrices. Même question pour une matrice scalaire.",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-2-exo-4",
+          "source": "AR21-2",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soient (A, B) ∈ T +(K)2, démontrer que AB ∈ T +(K). n n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-2-exo-5",
+          "source": "AR21-2",
+          "ref": "exo 5",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Montrer que l’application trace définie de M (K) dans K par: n n X tr: (a ) 7→ a ij kk k=1 est une forme linéaire. Quelle est la dimension de son noyau? Donner une base de son noyau. Soient (A, B) ∈ M (K)2, démontrer …",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-3-exo-1",
+          "source": "AR21-3",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit A ∈ M (K). Vrai ou faux: t (A2) = (t A)2. n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-3-exo-2",
+          "source": "AR21-3",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit A ∈ M (K). Vrai ou faux: t AA = At A. n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-3-exo-3",
+          "source": "AR21-3",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soient (A, B) ∈ T +(K)2, démontrer que AB ∈ T +(K). n n   1 1 1",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-3-exo-4",
+          "source": "AR21-3",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit A = 0 1 1. Trouver la matrice B telle que A = I + B. Pour   3 0 0 1 n ∈ N, calculer Bn et en déduire An.",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-3-exo-5",
+          "source": "AR21-3",
+          "ref": "exo 5",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "On travaille avec des matrices carrées de taille n. Que vaut E E pour ab cd (a, b, c, d ) ∈ 1, n 4?",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-3-exo-6",
+          "source": "AR21-3",
+          "ref": "exo 6",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Montrer que l’application trace définie de M (K) dans K par: n n X tr: (a ) 7→ a ij kk k=1 est une forme linéaire. Quelle est la dimension de son noyau? Donner une base de son noyau. Soient (A, B) ∈ M (K)2, démontrer …",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-4-exo-1",
+          "source": "AR21-4",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit A = 1 2 1. Calculer A2 et exprimer A2 en fonction de A et I.   3 1 1 2 Appliquer alors la méthode de la division euclidienne pour calculer An pour n ∈ N.",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-4-exo-2",
+          "source": "AR21-4",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit f l’endomorphisme de R3 dont la matrice dans la base canonique   3 −2 2 est: A = 1 2 0. Trouver une base de R3 dans laquelle la matrice   1 1 1 de f est diagonale de coefficients diagonaux: 1, 2 et 3.",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-4-exo-3",
+          "source": "AR21-4",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "On considère l’application linéaire: f: R [X ] → R [X ] 3 3 P 7→ 3(P − XP0) + X 2P00 1 Déterminer la matrice de f dans la base canonique. 2 Déterminer Ker(f ). 3 Déterminer Im(f ).",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-5-exo-1",
+          "source": "AR21-5",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Quelle est la dimension de L(R [X ], R2)? 3",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-5-exo-2",
+          "source": "AR21-5",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit B = (~i,~j) une base orthonormée de R2. Donner la matrice de la rotation de centre O et d’angle θ dans la base B.",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-5-exo-3",
+          "source": "AR21-5",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Quels sont les endomorphismes de R2 dont les matrices sont indépendantes de la base choisie?",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-5-exo-4",
+          "source": "AR21-5",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Démontrer qu’il est impossible de trouver (A, B) ∈ M (K)2 telles que n AB − BA = I. n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-6-exo-1",
+          "source": "AR21-6",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Vrai ou faux: si A ∈ T +(K) et si B ∈ D (K) alors AB ∈ T +(K)? n n n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-6-exo-2",
+          "source": "AR21-6",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "À l’aide de la formule du binôme, calculer Ak pour tout k ∈ N avec:! −1 7 A = 0 −1! 1 2",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-6-exo-3",
+          "source": "AR21-6",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Calculer les puissances de A =. 0 2",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-6-exo-4",
+          "source": "AR21-6",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Expliciter: T +(K) + T −(K). n n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-6-exo-5",
+          "source": "AR21-6",
+          "ref": "exo 5",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Que dire d’une matrice triangulaire supérieure et symétrique?",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-6-exo-6",
+          "source": "AR21-6",
+          "ref": "exo 6",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "On verra que T +(K) et S (K) ont la même dimension. Trouver un n n isomorphisme entre ces deux sous-espaces vectoriels.! n a b o",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-6-exo-7",
+          "source": "AR21-6",
+          "ref": "exo 7",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Étudier le lien entre C et E =, (a, b) ∈ R2. −b a",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-7-exo-1",
+          "source": "AR21-7",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Expliciter l’ensemble des matrices antisymétriques de taille 2. Écrire cet ensemble sous la forme d’un sous-espace vectoriel engendré.",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-7-exo-2",
+          "source": "AR21-7",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Montrer que le produit d’une matrice inversible et d’une matrice non inversible n’est pas inversible.",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-7-exo-3",
+          "source": "AR21-7",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Existe-t-il des matrices nilpotentes et inversibles?",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-7-exo-4",
+          "source": "AR21-7",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Écrire la matrice A = (δ + δ δ ) ∈ M (K). Expliciter i,j+1 1,i 4,j 4 l’endomorphisme, f, de K4 canoniquement associée à A. Montrer que f 4 = id. En déduire A−1. K4",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-7-exo-5",
+          "source": "AR21-7",
+          "ref": "exo 5",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Donner la matrice dans la base canonique de M (K) de la projection sur 2 S (K) parallèlement à A (K). 2 2",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-8-exo-1",
+          "source": "AR21-8",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "On considère les deux bases de R2 suivantes: B = (e = (1, 1), e = (0, −1)) et B0 = (e0 = (1, 0), e0 = (2, 3)) 1 2 1 2 Former la matrice de passage de B à B0 et former la matrice de passage de B0 à B.",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-8-exo-2",
+          "source": "AR21-8",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit A ∈ GL (K) et B ∈ M (K). On suppose que BA−1 = I. Peut-on n n n en déduire que B = A?! 1 2 5",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-8-exo-3",
+          "source": "AR21-8",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Donner une base du noyau et de l’image de A =. 1 2 5",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-8-exo-4",
+          "source": "AR21-8",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Démontrer que la matrice A = −E + E + E + 2E ∈ M (R) est 11 32 23 44 4 inversible et trouver son inverse.",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-8-exo-5",
+          "source": "AR21-8",
+          "ref": "exo 5",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit B la base canonique de Kn et A ∈ M (K) inversible. Existe-t-il une n base B0 de Kn telle que A = P? B→B0 Existe-t-il une base B00 de Kn telle que A = P? B00→B",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-9-exo-1",
+          "source": "AR21-9",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Quelle est la trace d’une matrice antisymétrique?",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-9-exo-2",
+          "source": "AR21-9",
+          "ref": "exo 2",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Que dire d’une matrice scalaire de trace nulle?",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-9-exo-3",
+          "source": "AR21-9",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Vrai ou faux: une matrice semblable à une matrice inversible est inversible?",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-9-exo-4",
+          "source": "AR21-9",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Vrai ou faux: deux matrices inversibles sont semblables?",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-9-exo-5",
+          "source": "AR21-9",
+          "ref": "exo 5",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Vrai ou faux: si tr(A) = 0 alors tr(A2) = 0?",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-9-exo-6",
+          "source": "AR21-9",
+          "ref": "exo 6",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Montrer qu’une matrice semblable à une matrice nilpotente est nilpotente.",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-9-exo-7",
+          "source": "AR21-9",
+          "ref": "exo 7",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit A ∈ T +(K) inversible. Vrai ou faux: tr(A−1) = tr(A)−1? n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-9-exo-8",
+          "source": "AR21-9",
+          "ref": "exo 8",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Deux matrices qui ont la même trace sont-elles semblables?",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-9-exo-9",
+          "source": "AR21-9",
+          "ref": "exo 9",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Quelle est la trace de l’endomorphisme de K [X ] défini par n f: P 7→ P(X + 1) − P(X )?",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "ar21-9-exo-10",
+          "source": "AR21-9",
+          "ref": "exo 10",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Quelle est la trace de f ∈ L(M (K)) avec f: M 7→t M? n",
+          "corrigeRef": "réponse dans le PDF"
+        },
+        {
+          "id": "colle-22-24-exo-1",
+          "source": "Colle 22-24",
+          "ref": "exo 1",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "On pose A = 8 0, résoudre l’équation M 3 = A d’inconnue M ∈ M (R). Même question avec M ∈ M (C). 0 −1 2 2",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-3",
+          "source": "Colle 22-24",
+          "ref": "exo 3",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Calculer les puissances de A = 1 1. 1 0",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-4",
+          "source": "Colle 22-24",
+          "ref": "exo 4",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": false,
+          "statement": "Soit n≥ 2. Soient (A, B) ∈ M (R)2 telles que AB = I avec A qui a tous ses coefficients strictement positifs. n n 1. Démontrer qu’au moins n coefficients de B sont strictement positifs et au moins n coefficients de B …",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-5",
+          "source": "Colle 22-24",
+          "ref": "exo 5",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit A ∈ M (K). 2 1. Justifier que A est inversible si et seulement si det(A) ̸= 0. 2. Vérifier que A2 − tr(A)A + det(A)I = 0. 2 3. Montrer que si A3 = 0 alors A2 = 0. 4. Démontrer que pour tous (A, B, C) ∈ M (K)3, (AB …",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-6",
+          "source": "Colle 22-24",
+          "ref": "exo 6",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": false,
+          "statement": "Soit A = 1 2. Démontrer que B ∈ M (R) commute avec A si et seulement s’il existe (s, t) ∈ R2 tels que 3 4 2 B = sI + tA. 2",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-7",
+          "source": "Colle 22-24",
+          "ref": "exo 7",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soient (A, B) ∈ M (R)2. n 1. Démontrer que tr(AtA) = 0 si et seulement si A = 0. 2. On suppose que tr(AtA + BtB) = tr(AB +t AtB), démontrer que A =t B.",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-8",
+          "source": "Colle 22-24",
+          "ref": "exo 8",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ≥ 2. 1. Démontrer que les matrices de rang 1 engendrent M (K). n 2. Démontrer que les matrices de rang 2 engendrent M (K). n",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-9",
+          "source": "Colle 22-24",
+          "ref": "exo 9",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": false,
+          "statement": "Les matrices B et C suivantes sont-elles semblables?     1 1 1 1 0 0 1. B = 0 2 1 et C = 0 2 0. 0 0 3 0 0 3     2 1 1 2 0 0 2. B = 0 3 1 et C = 0 3 0. 0 0 3 0 0 3",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-11",
+          "source": "Colle 22-24",
+          "ref": "exo 11",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit A = 0 −2 −9. Calculer (A − I 3 )2, en déduire An pour tout n ∈ Z. 0 1 4",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-12",
+          "source": "Colle 22-24",
+          "ref": "exo 12",
+          "mode": "m3",
+          "difficulty": 3,
+          "favorite": false,
+          "statement": "Soit E un espace vectoriel de dimension 3 et f ∈ L(E) tel que f 3 = f 2 et dim(Ker(f − id )) = 1. Démontrer E qu’il existe une base B de E telle que:   1 0 0 M B (f ) = 0 0 α avec α ∈ {0, 1} 0 0 0 5 Colle Matrices",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-15",
+          "source": "Colle 22-24",
+          "ref": "exo 15",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Montrer que l’ensemble suivant est un sous-groupe de GL (R) isomorphe à (R, +): 3    1 0 0   G = −x2 1 x, x ∈ R  −2x 0 1    1 0 0",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-16",
+          "source": "Colle 22-24",
+          "ref": "exo 16",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit A ∈ M (K) telle que A2 = α I + β A avec (α, β ) ∈ R2 et α ̸= 0. Démontrer que pour tout n ∈ Z, n 2 2 2 2 2 2 An ∈ Vect(I, A). 2",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-17",
+          "source": "Colle 22-24",
+          "ref": "exo 17",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "On considère: f: R [X] → R [X] 3 3 P → (X2 − 1)P ′′ + 2XP ′ Déterminer la matrice de f dans la base canonique de R [X], en déduire Im(f ) et Ker(f ). 3",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-17",
+          "source": "Colle 22-24",
+          "ref": "exo 17",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": false,
+          "statement": "Soit A ∈ M (K) telle que rg(A) = tr(A) = 1. Démontrer que A est la matrice d’un projecteur. n",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-18",
+          "source": "Colle 22-24",
+          "ref": "exo 18",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": false,
+          "statement": "Soit f ∈ L(R4) dont la matrice dans la base canonique notée B est:   1 −1 2 −2 0 0 1 −1 A =   1 −1 1 0  1 −1 1 0 1. Déterminer Ker(f ), rg(f ) et Im(f ). 2. Déterminer une base de Ker(f 2) et Ker((f − id)2). …",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-19",
+          "source": "Colle 22-24",
+          "ref": "exo 19",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N∗ et ω = e 2 n iπ. On pose A = (ω(i−1)(j−1)) 1≤i,j≤n. 1. Calculer AA ou` A désigne la matrice obtenue à partir de A en conjuguant tous les coefficients de A. 2. En déduire que A est inversible et donner A−1.",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-20",
+          "source": "Colle 22-24",
+          "ref": "exo 20",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit A ∈ M (R) triangulaire supérieure, montrer que AtA =t AA si et seulement si A est diagonale. n",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-21",
+          "source": "Colle 22-24",
+          "ref": "exo 21",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": false,
+          "statement": "Soit A ∈ M (K) avec rg(A) = 1. n 1. Démontrer qu’il existe (X, Y ) ∈ M (K)2 telles que A = XtY. On note a =t Y X. n,1 2. Soit k ∈ N∗, donner une expression de Ak en fonction de A et a. 3. En déduire une condition …",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-22",
+          "source": "Colle 22-24",
+          "ref": "exo 22",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": false,
+          "statement": "Soit A =   a 0 a   avec a ∈ R∗. Calculer An pour n ∈ N.      1 1  0 a2 a 12 Colle Matrices",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-24",
+          "source": "Colle 22-24",
+          "ref": "exo 24",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": false,
+          "statement": "Calculer les puissances de la matrice suivante ou` (a, b, c) ∈ K3:  a2 ab ac  A = ab b2 bc ac bc c2   a",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-26",
+          "source": "Colle 22-24",
+          "ref": "exo 26",
+          "mode": "m2",
+          "difficulty": 2,
+          "favorite": false,
+          "statement": "Soit n ≥ 2, (a, b) ∈ R2, on considère la matrice de M (R) suivante: n   a b... b  b a......   M (a, b) =   ......... b    b... b a On pose F = {M (a, b), (a, b) ∈ R2}. 1. Montrer que F est un sous-espace …",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-27",
+          "source": "Colle 22-24",
+          "ref": "exo 27",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N∗, quel est le rang de A = (sin(i + j)) ∈ M (R)? 1≤i,j≤n n",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-28",
+          "source": "Colle 22-24",
+          "ref": "exo 28",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N∗, A ∈ M (R) telle que A5 + A = I. Démontrer que A2 + A + I est inversible et trouver son inverse. n n n",
+          "corrigeRef": "corrigé inline"
+        },
+        {
+          "id": "colle-22-24-exo-29",
+          "source": "Colle 22-24",
+          "ref": "exo 29",
+          "mode": "m2",
+          "difficulty": 1,
+          "favorite": false,
+          "statement": "Soit n ∈ N∗ et (a ) ∈ Cn+1. On pose: i 0≤i≤n f: C [X] → Cn+1 n P → (P (i)(a )) i 0≤i≤n Justifier que f est un isomorphisme d’espaces vectoriels.",
+          "corrigeRef": "corrigé inline"
+        }
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "id": "prob-ds0",
+      "source": "DS0",
+      "mode": "m3",
+      "statement": "Problème complet — ouvre le sujet.",
+      "corrigeRef": "voir DS0_corrige.pdf"
+    },
+    {
+      "id": "prob-ds1",
+      "source": "DS1",
+      "mode": "m3",
+      "statement": "Problème complet — ouvre le sujet.",
+      "corrigeRef": "voir DS1_corrige.pdf"
+    },
+    {
+      "id": "prob-ds2",
+      "source": "DS2",
+      "mode": "m3",
+      "statement": "Problème 1: Deux formules pour le calcul intégral",
+      "corrigeRef": "voir DS2.5_corrige_partie3.pdf"
+    },
+    {
+      "id": "prob-ds3",
+      "source": "DS3",
+      "mode": "m3",
+      "statement": "Problème complet — ouvre le sujet.",
+      "corrigeRef": "voir DS3_corrige.pdf"
+    },
+    {
+      "id": "prob-ds4",
+      "source": "DS4",
+      "mode": "m3",
+      "statement": "Soit x ∈ R, on note x la partie entière de x. On appelle partie décimale de x le réel défini par:",
+      "corrigeRef": "voir DS4_corrige.pdf"
+    },
+    {
+      "id": "prob-ds5",
+      "source": "DS5",
+      "mode": "m3",
+      "statement": "Problème complet — ouvre le sujet.",
+      "corrigeRef": "voir DS5_corrige.pdf"
+    },
+    {
+      "id": "prob-ds6",
+      "source": "DS6",
+      "mode": "m3",
+      "statement": "Problème complet — ouvre le sujet.",
+      "corrigeRef": "voir DS6_corrige.pdf"
+    },
+    {
+      "id": "prob-ds7",
+      "source": "DS7",
+      "mode": "m3",
+      "statement": "Problème 1: Matrices stochastiques",
+      "corrigeRef": "voir DS7_corrige.pdf"
+    },
+    {
+      "id": "prob-ds-itc",
+      "source": "DS ITC",
+      "mode": "m3",
+      "statement": "Exercice: Questions diverses sur les notions du cours",
+      "corrigeRef": "voir DS_ITC_corrige.pdf"
+    },
+    {
+      "id": "prob-dm1",
+      "source": "DM1",
+      "mode": "m3",
+      "statement": "Soit α ∈ R. Le but de ce devoir est étudier la suite (S ) définie pour n ≥ 1 par:",
+      "corrigeRef": "voir DM01_corrige.pdf"
+    },
+    {
+      "id": "prob-dm2",
+      "source": "DM2",
+      "mode": "m3",
+      "statement": "Partie A: Formule d’inversion de Pascal",
+      "corrigeRef": "voir DM02_corrige.pdf"
+    },
+    {
+      "id": "prob-dm3",
+      "source": "DM3",
+      "mode": "m3",
+      "statement": "Soit f: x → ln(x2 − 2x + 3).",
+      "corrigeRef": "voir DM03_corrige.pdf"
+    },
+    {
+      "id": "prob-dm4",
+      "source": "DM4",
+      "mode": "m3",
+      "statement": "Problème: À la découverte de l’arctangente",
+      "corrigeRef": "voir DM04_corrige.pdf"
+    },
+    {
+      "id": "prob-dm5",
+      "source": "DM5",
+      "mode": "m3",
+      "statement": "On considère l’intégrale I suivante:",
+      "corrigeRef": "voir DM05_corrige.pdf"
+    },
+    {
+      "id": "prob-dm6",
+      "source": "DM6",
+      "mode": "m3",
+      "statement": "On note I =] − ∞, 1[ et I =]1, +∞[. On va chercher les solutions à valeurs réelles de (E): (1 − x)y + xy = ex.",
+      "corrigeRef": "voir DM06_corrige.pdf"
+    },
+    {
+      "id": "prob-dm7",
+      "source": "DM7",
+      "mode": "m3",
+      "statement": "On définit la fonction polynomiale P: z → (z + i)5 − (z − i)5.",
+      "corrigeRef": "voir DM07_corrige.pdf"
+    },
+    {
+      "id": "prob-dm8",
+      "source": "DM8",
+      "mode": "m3",
+      "statement": "Exercice 1: Autour de la fonction indicatrice",
+      "corrigeRef": "voir DM08_corrige.pdf"
+    },
+    {
+      "id": "prob-dm9",
+      "source": "DM9",
+      "mode": "m3",
+      "statement": "Problème complet — ouvre le sujet.",
+      "corrigeRef": "voir DM09_corrige.pdf"
+    },
+    {
+      "id": "prob-dm10",
+      "source": "DM10",
+      "mode": "m3",
+      "statement": "Soit (u n ) n∈N∗ une suite réelle. On définit, à partir de (u n ), une nouvelle suite dont le terme général est donné",
+      "corrigeRef": "voir DM10_corrige.pdf"
+    },
+    {
+      "id": "prob-dm11",
+      "source": "DM11",
+      "mode": "m3",
+      "statement": "Exercice: L’anneau [j]",
+      "corrigeRef": "voir DM11_corrige.pdf"
+    },
+    {
+      "id": "prob-dm12",
+      "source": "DM12",
+      "mode": "m3",
+      "statement": "On notera dans toute la suite cet inv erse a−1.",
+      "corrigeRef": "voir DM12_corrige.pdf"
+    },
+    {
+      "id": "prob-dm13",
+      "source": "DM13",
+      "mode": "m3",
+      "statement": "Soit f: [0, 1] → [0, 1] une fonction continue.",
+      "corrigeRef": "voir DM13_corrige.pdf"
+    },
+    {
+      "id": "prob-dm14",
+      "source": "DM14",
+      "mode": "m3",
+      "statement": "Soit a < b deux réels. Le but de cet exercice est de généraliser le théorème des accroissements finis en démontrant",
+      "corrigeRef": "voir DM14_corrige.pdf"
+    },
+    {
+      "id": "prob-dm15",
+      "source": "DM15",
+      "mode": "m3",
+      "statement": "On considère une suite d’ouverts (Ω ) de R avec pour tout n ∈ N, Ω dense dans R. On note Ω = Ω. Soit",
+      "corrigeRef": "voir DM15_corrige.pdf"
+    },
+    {
+      "id": "prob-dm16",
+      "source": "DM16",
+      "mode": "m3",
+      "statement": "Soit (n, p, q) ∈ (N∗)3, on considère le polynôme:",
+      "corrigeRef": "voir DM16.5_corrige.pdf"
+    },
+    {
+      "id": "prob-dm17",
+      "source": "DM17",
+      "mode": "m3",
+      "statement": "Soit E l’ensemble des polynômes de R [X] qui possèdent 2 comme racine au moins double.",
+      "corrigeRef": "voir DM17_corrige.pdf"
+    },
+    {
+      "id": "prob-dm18",
+      "source": "DM18",
+      "mode": "m3",
+      "statement": "Soit E un K-espace vectoriel de dimension finie non nulle. Un endomorphisme f de E est dit nilpotent si et",
+      "corrigeRef": "voir DM18_corrige.pdf"
+    },
+    {
+      "id": "prob-dm19",
+      "source": "DM19",
+      "mode": "m3",
+      "statement": "Soit E un R-espace vectoriel de dimension n ≥ 1. On considère une famille F = (e ) ou` p ∈ N∗ positivement",
+      "corrigeRef": "voir DM19_corrige.pdf"
+    },
+    {
+      "id": "prob-dm20",
+      "source": "DM20",
+      "mode": "m3",
+      "statement": "Problème: Matrices magiques",
+      "corrigeRef": "voir DM20_corrige.pdf"
+    },
+    {
+      "id": "prob-concours-blanc-2017",
+      "source": "Concours blanc 2017",
+      "mode": "m3",
+      "statement": "Soit (E) l’équation différentielle: (1 − x)2 y = (2 − x) y. On note I l’intervalle ]−∞, 1[.",
+      "corrigeRef": "corrigé dans le PDF"
+    },
+    {
+      "id": "prob-concours-blanc-2019",
+      "source": "Concours blanc 2019",
+      "mode": "m3",
+      "statement": "Problème d’algèbre",
+      "corrigeRef": "corrigé dans le PDF"
+    },
+    {
+      "id": "prob-concours-blanc-2021",
+      "source": "Concours blanc 2021",
+      "mode": "m3",
+      "statement": "Problème d’algèbre",
+      "corrigeRef": "corrigé dans le PDF"
+    },
+    {
+      "id": "prob-concours-blanc-2024",
+      "source": "Concours blanc 2024",
+      "mode": "m3",
+      "statement": "Problème d’algèbre",
+      "corrigeRef": "corrigé dans le PDF"
+    },
+    {
+      "id": "prob-concours-blanc-2025",
+      "source": "Concours blanc 2025",
+      "mode": "m3",
+      "statement": "Problème d’algèbre",
+      "corrigeRef": "corrigé dans le PDF"
+    }
+  ]
+}
